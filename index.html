@@ -1,0 +1,140 @@
+
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elena Mohagheghi</title>
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('aj-theme');
+      if (t === 'dark' || t === 'light') {
+        document.documentElement.setAttribute('data-theme', t);
+      } else {
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+      }
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+
+</head>
+<body>
+
+<div class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#/" class="mark" id="homeLink"><span class="name">Elena Mohagheghi</span></a>
+    <div class="topbar-right">
+      <div class="contact-icons">
+        <a href="https://www.linkedin.com/in/nasrin-mohagheghi/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zM8.5 8.5h3.8v2h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.75c0-1.6-.03-3.66-2.23-3.66-2.24 0-2.58 1.75-2.58 3.55V23h-4V8.5z"/></svg>
+        </a>
+        <a href="https://github.com/nasrinmgh" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18.92-.26 1.91-.38 2.9-.39.98.01 1.97.13 2.9.39 2.21-1.5 3.18-1.18 3.18-1.18.63 1.6.24 2.77.12 3.06.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.07.78 2.17v3.22c0 .31.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg>
+        </a>
+        <a href="mailto:nasrinmohaghegh98@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+        </a>
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle dark mode" type="button">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="top-spacer" id="topSpacer"></div>
+
+<a id="top"></a>
+<div id="listView">
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero-topline">
+      <span class="hero-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Open to internships &amp; junior roles
+      </span>
+      <span class="hero-role">Web Developer · Frontend to Full-stack</span>
+    </div>
+    <h1 class="name">Aspiring Full-Stack Developer</h1>
+    <div class="hero-sub">
+      <div class="hero-copy">
+        <p class="hero-tagline">
+          <span class="tagline-full">From pixels to logic, from ideas to solutions.</span>
+          <span class="tagline-short">From pixels to logic, from ideas to solutions.</span>
+        </p>
+        <p class="hero-intro">I'm interested in understanding how things work, not just how they look — exploring the logic behind applications and building solutions that connect interfaces, data, and functionality.</p>
+        <div class="hero-meta">
+          <span>07 projects</span>
+          <span class="hero-sep" aria-hidden="true"></span>
+          <span>Portfolio · 2026</span>
+        </div>
+      </div>
+      <button type="button" class="hero-toggle" id="heroToggle" aria-expanded="false" aria-controls="stackSheet" aria-label="Show tech stack">
+        Tech stack
+      </button>
+    </div>
+    <div class="stack-sheet" id="stackSheet">
+      <button type="button" class="stack-sheet-backdrop" id="stackBackdrop" aria-label="Close tech stack" tabindex="-1"></button>
+      <div class="stack-sheet-panel" role="dialog" aria-modal="true" aria-labelledby="stackSheetTitle">
+        <div class="stack-sheet-head">
+          <h2 id="stackSheetTitle">Tech stack</h2>
+          <button type="button" class="stack-sheet-close" id="stackClose" aria-label="Close">x</button>
+        </div>
+        <div class="tech-stack" aria-label="Tech stack">
+          <div class="tech-group">
+            <span class="tech-label">Frontend</span>
+            <p class="tech-items">JavaScript (ES6+) · React · HTML5 · CSS3 · Tailwind CSS · Vite · GSAP</p>
+          </div>
+          <div class="tech-group">
+            <span class="tech-label">Backend</span>
+            <p class="tech-items">Node.js · Express.js · REST APIs · Serverless Functions</p>
+          </div>
+          <div class="tech-group">
+            <span class="tech-label">Databases</span>
+            <p class="tech-items">PostgreSQL · MongoDB · localStorage</p>
+          </div>
+          <div class="tech-group">
+            <span class="tech-label">Authentication</span>
+            <p class="tech-items">JWT · bcrypt · Firebase Auth</p>
+          </div>
+          <div class="tech-group">
+            <span class="tech-label">Tools &amp; Deploy</span>
+            <p class="tech-items">Git · GitHub · PWA / Workbox · Vercel</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="grid" id="grid"></div>
+</div>
+</div>
+
+<div id="detailView" class="detail-view" hidden></div>
+
+<div id="lightbox" class="lightbox" hidden aria-modal="true" role="dialog" aria-label="Screenshot">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">x</button>
+  <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous"><</button>
+  <div class="lightbox-stage" id="lightboxStage">
+    <img id="lightboxImg" src="" alt="">
+  </div>
+  <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">></button>
+</div>
+
+<script src="assets/projects.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>
